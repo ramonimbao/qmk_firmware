@@ -1,0 +1,11 @@
+{
+    "manufacturer": "Patch",
+    "keyboard_name": "Pampu",
+    "url": "",
+    "maintainer": "ramonimbao",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x4001",
+        "vid": "0x341C"
+    }
+}
